@@ -1,0 +1,1 @@
+{"name":"tmp-backend","version":"1.0.0","type":"module","scripts":{"start":"node src/app.js","seance9":"node src/app-seance9.js","seance10":"node src/app-seance10.js","db:generate":"prisma generate","db:migrate":"prisma migrate dev --name init","db:check":"node src/check-db.js"},"dependencies":{"express":"^5.1.0","@prisma/client":"6.19.0"},"devDependencies":{"prisma":"6.19.0"}}
